@@ -1,7 +1,7 @@
 {
  "name": "Fête du 16 janvier",
  "short_name": "Fête du 16",
- "description": "Les courses, le planning et le jour J.",
+ "description": "Les courses, la papeterie, le planning et le jour J.",
  "lang": "fr",
  "start_url": "./",
  "scope": "./",

@@ -1,5 +1,5 @@
 // Sans reseau, l'application marche quand meme : tout est mis de cote au premier passage. Une nouvelle version des fichiers change « V », et le telephone reprend tout.
-const V = "fete-db67bd73a8", LETTRES = "lettres-1", FICHIERS = ["icone-180.png", "icone-192.png", "icone-512.png", "icone-masque-512.png", "./", "manifest.webmanifest"], FEUILLE = "https://fonts.googleapis.com/css2?family=Caprasimo&family=Grandstander:wght@500;600;700;800&display=fallback";
+const V = "fete-2d3ea29cd3", LETTRES = "lettres-1", FICHIERS = ["icone-180.png", "icone-192.png", "icone-512.png", "icone-masque-512.png", "./", "manifest.webmanifest"], FEUILLE = "https://fonts.googleapis.com/css2?family=Caprasimo&family=Grandstander:wght@500;600;700;800&display=fallback";
 const propre = async r => r.redirected ? new Response(await r.blob(), {status: 200, headers: r.headers}) : r;      // une page passee par une redirection ne peut pas servir telle quelle
 async function lettres() {                                                                                        // les deux polices : la feuille, puis les fichiers de l'alphabet latin
   const c = await caches.open(LETTRES), f = await fetch(FEUILLE, {signal: AbortSignal.timeout(6000)}); if (!f.ok) return;
